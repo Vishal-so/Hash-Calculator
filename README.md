@@ -40,7 +40,7 @@ optional GUI) suitable for a portfolio or resume project.
 ### Windows
 ```powershell
 # Python 3 ships with Tkinter by default
-git clone <your-repo-url>
+git clone https://github.com/Vishal-so/Hash-Calculator.git
 cd hash-calculator
 python hash_calculator.py --help
 ```
@@ -49,7 +49,7 @@ python hash_calculator.py --help
 ```bash
 sudo apt update
 sudo apt install python3 python3-tk -y   # python3-tk only needed for GUI
-git clone <your-repo-url>
+git clone https://github.com/Vishal-so/Hash-Calculator.git
 cd hash-calculator
 python3 hash_calculator.py --help
 ```
@@ -64,7 +64,7 @@ python3 hash_calculator.py --help
 ```bash
 pkg update
 pkg install python -y
-git clone <your-repo-url>
+git clone https://github.com/Vishal-so/Hash-Calculator.git
 cd hash-calculator
 python hash_calculator.py --help
 ```
